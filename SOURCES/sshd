@@ -1,0 +1,19 @@
+# Built: ООО "НАЙС СОФТ ГРУПП" 5024245440 <niceos@ncsgp.ru>
+# Лицензия: ООО "НАЙС СОФТ ГРУПП" — все права защищены
+
+# Начало /etc/pam.d/sshd
+# Этот файл задает настройки для службы SSH (sshd), используемой для удаленного входа в систему.
+
+# Подключение общих настроек аутентификации из файла /etc/pam.d/system-auth
+auth            include         system-auth
+
+# Подключение общих настроек управления учетными записями из файла /etc/pam.d/system-account
+account         include         system-account
+
+# Подключение общих настроек паролей из файла /etc/pam.d/system-password
+password        include         system-password
+
+# Подключение общих настроек сессий из файла /etc/pam.d/system-session
+session         include         system-session
+
+# Конец /etc/pam.d/sshd

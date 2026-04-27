@@ -1,0 +1,202 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:shadow-maint:shadow:*:*:*:*:*:*:*:*",
+      "reason": "github shadow-maint/shadow"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:shadow:shadow:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "Linux-PAM-devel",
+      "cracklib-devel",
+      "libpwquality-devel"
+    ],
+    "Conflicts": [
+      "toybox < 0.8.2-2"
+    ],
+    "Provides": [
+      "shadow-utils"
+    ],
+    "Requires": [
+      "Linux-PAM",
+      "cracklib",
+      "libpwquality",
+      "openssl",
+      "shadow = 4.18.0-2",
+      "shadow-libs = 4.18.0-2",
+      "shadow-tools = 4.18.0-2"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/shadow@4.18.0-2"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "93be1639a5bc0a498cc560740e165284457b47b63e0c7baff5d1f1176975b336",
+  "metadata_format": 2,
+  "package_dir": "shadow",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/shadow.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "shadow-4.18.0.tar.xz",
+        "gost12": "d6d4c5d9e4a8279e6f18f5e6c4133a59324718d78a62f0df8530f667900507c9",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "shadow-4.18.0.tar.xz",
+        "remote_url": "https://github.com/shadow-maint/shadow/releases/download/4.18.0/shadow-4.18.0.tar.xz",
+        "sha256": "add4604d3bc410344433122a819ee4154b79dd8316a56298c60417e637c07608",
+        "size": 2347912,
+        "token": "https://github.com/shadow-maint/shadow/releases/download/4.18.0/shadow-4.18.0.tar.xz",
+        "wanted": "shadow-4.18.0.tar.xz"
+      },
+      {
+        "dst_name": "login",
+        "gost12": "88cf6473de5808a11a5ca4d23d7de7fb3ead3c50813b1bdf0107b45426796b89",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "login",
+        "remote_url": null,
+        "sha256": "e7fb9adb9268d81b7b6ce234a1ab12dcd39faa4c686886dc340c79fbddb835b0",
+        "size": 2783,
+        "token": "login",
+        "wanted": "login"
+      },
+      {
+        "dst_name": "passwd",
+        "gost12": "32b9be57a5490cd2ddbfab1b9eb91d6da08a2cac06cf4e6e572e21a08253c8b5",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "passwd",
+        "remote_url": null,
+        "sha256": "f238f9a4768b991fafa332a613faa51ccec5f333ef0b94e6330542b140945343",
+        "size": 689,
+        "token": "passwd",
+        "wanted": "passwd"
+      },
+      {
+        "dst_name": "su",
+        "gost12": "6693454eec9b093cd58f08795191a6f9df4155a69537189f9fcb30fd2632b1f2",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "su",
+        "remote_url": null,
+        "sha256": "d897c91b619192c25eca8353d9e63ff27f146e4209e4b145c3821cfe2aabe08c",
+        "size": 1636,
+        "token": "su",
+        "wanted": "su"
+      },
+      {
+        "dst_name": "chpasswd",
+        "gost12": "06306be620ab8b47a55a4d2c39a40da0adc8e1708be44cab9b9423a2707b16ea",
+        "index": 4,
+        "kind": "Source",
+        "pool_path": "chpasswd",
+        "remote_url": null,
+        "sha256": "afcc8e0c0f841d7714984911ad1ad0009662acdb0fbba157bb206ce58fca4d97",
+        "size": 1054,
+        "token": "chpasswd",
+        "wanted": "chpasswd"
+      },
+      {
+        "dst_name": "chage",
+        "gost12": "ecbc761dcd7284a91725a419687a52f5fafd8bc22580edcc0aeca3caf7ff3761",
+        "index": 5,
+        "kind": "Source",
+        "pool_path": "chage",
+        "remote_url": null,
+        "sha256": "b8112dfb68b17472ad832023ce87c7f193c8fc6e217f3d434386f03d4c8f66bf",
+        "size": 917,
+        "token": "chage",
+        "wanted": "chage"
+      },
+      {
+        "dst_name": "sshd",
+        "gost12": "ad76c315864044535438c4d480f58702ea3f28e3ee1b4358b0d9c86626efdfc5",
+        "index": 6,
+        "kind": "Source",
+        "pool_path": "sshd",
+        "remote_url": null,
+        "sha256": "9fe910e9085c37d3331a8dfb02f3ebb7ad7e5b0dd2b85203115a92c75d23c2ad",
+        "size": 1081,
+        "token": "sshd",
+        "wanted": "sshd"
+      },
+      {
+        "dst_name": "useradd",
+        "gost12": "e88598b636106b2365b340a9eb46b514521bb85ba6cc3a7e9098cf53fa0b601e",
+        "index": 12,
+        "kind": "Source",
+        "pool_path": "useradd",
+        "remote_url": null,
+        "sha256": "f48c75c39df84bc0086b09dd858346497312274cb8ca2d5238dc0f82ae68bf28",
+        "size": 117,
+        "token": "useradd",
+        "wanted": "useradd"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 8,
+    "total": 8
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.18.0-2",
+    "gost12": "694bff89c42fbd86ca6b06626a8ec40fa0c35503e0c32326e37cbd7ef9776f76",
+    "license": "BSD-3-Clause AND GPL-2.0-or-later",
+    "name_tag": "shadow",
+    "preprocessed_sha256": "70fcfe028ff4e529a37d59390bcb59610e93e1ae76691580ce0382e4b8cadd70",
+    "release": "2",
+    "sha256": "adf90ec6e6a0ad145fb7ee1d05c9dcad260d8fefe0abcab45c7f9263bb16a92f",
+    "summary": "Shadow password file and account management tools",
+    "url": "https://github.com/shadow-maint/shadow",
+    "version": "4.18.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "shadow-maint/shadow"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

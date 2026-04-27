@@ -1,0 +1,30 @@
+# Built: ООО "НАЙС СОФТ ГРУПП" 5024245440 <niceos@ncsgp.ru>
+# Лицензия: ООО "НАЙС СОФТ ГРУПП" — все права защищены
+
+# Начало /etc/pam.d/su
+# Этот файл задает настройки для утилиты su, используемой для переключения между пользователями.
+
+# Разрешение root выполнять su без дополнительных проверок
+auth sufficient pam_rootok.so
+
+# Разрешение пользователям из группы wheel выполнять su без ввода пароля
+# Отключено по умолчанию
+#auth      sufficient  pam_wheel.so trust use_uid
+
+# Подключение общих настроек аутентификации из файла /etc/pam.d/system-auth
+auth include system-auth
+
+# Ограничение использования su только пользователями из группы wheel
+# Отключено по умолчанию
+#auth      required    pam_wheel.so use_uid
+
+# Подключение общих настроек управления учетными записями из файла /etc/pam.d/system-account
+account include system-account
+
+# Установка переменных окружения по умолчанию для пользователя (на основе /etc/security/pam_env.conf)
+session required pam_env.so
+
+# Подключение общих настроек сессий из файла /etc/pam.d/system-session
+session include system-session
+
+# Конец /etc/pam.d/su

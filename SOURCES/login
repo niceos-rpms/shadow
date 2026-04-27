@@ -1,0 +1,47 @@
+# Built: ООО "НАЙС СОФТ ГРУПП" 5024245440 <niceos@ncsgp.ru>
+# Лицензия: ООО "НАЙС СОФТ ГРУПП" — все права защищены
+
+# Начало /etc/pam.d/login
+# Этот файл задает настройки аутентификации, управления учетными записями, сессиями и паролями для процесса входа в систему через login.
+
+# Установка задержки в 3 секунды перед следующей попыткой ввода пароля при неудачной аутентификации
+auth optional pam_faildelay.so delay=3000000
+
+# Проверка, разрешено ли пользователю входить в систему (например, при наличии /etc/nologin)
+auth requisite pam_nologin.so
+
+# Проверка, разрешено ли root входить в систему через определенные терминалы
+# Отключено по умолчанию. Для работы требуется создать файл /etc/securetty (см. man 5 securetty)
+#auth      required    pam_securetty.so
+
+# Добавление дополнительных групп для пользователя — отключено по умолчанию
+#auth      optional    pam_group.so
+
+# Подключение общих настроек аутентификации из файла system-auth
+auth include system-auth
+
+# Проверка доступа для пользователя (на основе /etc/security/access.conf)
+account required pam_access.so
+
+# Подключение общих настроек управления учетными записями из файла system-account
+account include system-account
+
+# Установка переменных окружения по умолчанию для пользователя (на основе /etc/security/pam_env.conf)
+session required pam_env.so
+
+# Установка ограничений ресурсов для пользователя (на основе /etc/security/limits.conf)
+session required pam_limits.so
+
+# Отображение сообщения дня (MOTD) — отключено по умолчанию
+#session   optional    pam_motd.so
+
+# Проверка почты пользователя — отключено по умолчанию
+#session   optional    pam_mail.so      standard quiet
+
+# Подключение общих настроек сессий из файла system-session
+session include system-session
+
+# Подключение общих настроек паролей из файла system-password
+password include system-password
+
+# Конец /etc/pam.d/login

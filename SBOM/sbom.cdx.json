@@ -1,0 +1,314 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/shadow-maint/shadow"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "shadow",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "shadow"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.18.0-2"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "adf90ec6e6a0ad145fb7ee1d05c9dcad260d8fefe0abcab45c7f9263bb16a92f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "93be1639a5bc0a498cc560740e165284457b47b63e0c7baff5d1f1176975b336"
+        }
+      ],
+      "purl": "pkg:rpm/shadow@4.18.0-2",
+      "type": "library",
+      "version": "4.18.0-2"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "add4604d3bc410344433122a819ee4154b79dd8316a56298c60417e637c07608"
+        }
+      ],
+      "name": "shadow-4.18.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/shadow-maint/shadow/releases/download/4.18.0/shadow-4.18.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "shadow-4.18.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e7fb9adb9268d81b7b6ce234a1ab12dcd39faa4c686886dc340c79fbddb835b0"
+        }
+      ],
+      "name": "login",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "login"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "login"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f238f9a4768b991fafa332a613faa51ccec5f333ef0b94e6330542b140945343"
+        }
+      ],
+      "name": "passwd",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "passwd"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "passwd"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d897c91b619192c25eca8353d9e63ff27f146e4209e4b145c3821cfe2aabe08c"
+        }
+      ],
+      "name": "su",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "su"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "su"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "afcc8e0c0f841d7714984911ad1ad0009662acdb0fbba157bb206ce58fca4d97"
+        }
+      ],
+      "name": "chpasswd",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "chpasswd"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "chpasswd"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b8112dfb68b17472ad832023ce87c7f193c8fc6e217f3d434386f03d4c8f66bf"
+        }
+      ],
+      "name": "chage",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "chage"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "chage"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9fe910e9085c37d3331a8dfb02f3ebb7ad7e5b0dd2b85203115a92c75d23c2ad"
+        }
+      ],
+      "name": "sshd",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "6"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "sshd"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sshd"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f48c75c39df84bc0086b09dd858346497312274cb8ca2d5238dc0f82ae68bf28"
+        }
+      ],
+      "name": "useradd",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "12"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "useradd"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "useradd"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/shadow-maint/shadow"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "shadow",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "shadow"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.18.0-2"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "adf90ec6e6a0ad145fb7ee1d05c9dcad260d8fefe0abcab45c7f9263bb16a92f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "93be1639a5bc0a498cc560740e165284457b47b63e0c7baff5d1f1176975b336"
+        }
+      ],
+      "purl": "pkg:rpm/shadow@4.18.0-2",
+      "type": "library",
+      "version": "4.18.0-2"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
